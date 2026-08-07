@@ -1,0 +1,9 @@
+node_modules/
+auth/state.json
+downloads/*.pdf
+logs/*.log
+logs/screenshots/*.png
+progress.json
+logs/debug-page-dump.html
+logs/debug-screenshot.png
+.DS_Store

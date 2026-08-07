@@ -1,0 +1,21 @@
+{
+  "name": "eppi-downloader",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright automation for bulk-downloading PDFs from EPPI Reviewer Web.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "login": "node index.js --login-only",
+    "test-run": "node index.js --max=5",
+    "debug": "node debug-inspect.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "playwright": "^1.47.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
